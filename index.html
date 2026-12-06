@@ -106,6 +106,10 @@
   .phone { position: relative; width: min(100%, 320px); margin: 0 auto; padding: 10px; border-radius: 46px; background: linear-gradient(160deg, #2a2a2e, #0b0b0c 40%, #1c1c1f); box-shadow: 0 0 0 1px #3a3a3f inset, 0 30px 60px -20px rgba(0,0,0,.9); }
   .phone img { width: 100%; aspect-ratio: 1206 / 2622; object-fit: cover; object-position: top; border-radius: 37px; background: #000; }
   .hero .phone { width: min(100%, 340px); }
+  .watches { display: flex; justify-content: center; align-items: flex-start; gap: 20px; }
+  .watch { width: min(46%, 210px); padding: 12px; border-radius: 52px; background: linear-gradient(160deg, #2a2a2e, #0b0b0c 40%, #1c1c1f); box-shadow: 0 0 0 1px #3a3a3f inset, 0 30px 60px -20px rgba(0,0,0,.9); }
+  .watch + .watch { margin-top: 56px; }
+  .watch img { display: block; width: 100%; aspect-ratio: 416 / 496; border-radius: 40px; background: #000; }
 
   /* Price band */
   .band { border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); background: var(--card); }
@@ -311,6 +315,7 @@
           <ul class="points">
             <li>Starts by itself after every set</li>
             <li>Add or take off 15 seconds, or skip it</li>
+            <li>Follow it on the Lock Screen and in the Dynamic Island</li>
             <li>Set your own rest length, or turn it off</li>
           </ul>
         </div>
@@ -319,6 +324,27 @@
     </section>
 
     <section class="feature">
+      <div class="wrap">
+        <div class="copy reveal">
+          <p class="kicker">Apple Watch and Apple Health</p>
+          <h2>Leave the phone on the bench.</h2>
+          <p class="lede">Start your workout on iPhone, then log every set from your wrist. The Watch shows what's next and runs your rest.</p>
+          <ul class="points">
+            <li>Change reps and weight with the Digital Crown, then tap Done</li>
+            <li>A countdown ring for every rest, with +15 and Skip</li>
+            <li>Finished workouts saved to Apple Health, with their calories</li>
+            <li>Average and peak heart rate when you wear your Watch</li>
+            <li>Weigh-ins from Health, and steps beside your training</li>
+          </ul>
+        </div>
+        <div class="watches reveal">
+          <div class="watch"><img src="img/watch-next-set.png" width="416" height="496" loading="lazy" alt="Apple Watch showing Push Day, Barbell Bench Press set 3 of 4 at 8 reps and 195 lbs, with a Done button."></div>
+          <div class="watch"><img src="img/watch-rest.png" width="416" height="496" loading="lazy" alt="Apple Watch rest ring counting down 0:47 of 1:30 before set 3 of Barbell Bench Press, with minus 15, plus 15 and Skip buttons."></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="feature flip">
       <div class="wrap">
         <div class="copy reveal">
           <p class="kicker">Own every record</p>
@@ -341,7 +367,7 @@
       </div>
     </section>
 
-    <section class="feature flip">
+    <section class="feature">
       <div class="wrap">
         <div class="copy reveal">
           <p class="kicker">Library</p>
@@ -357,7 +383,7 @@
       </div>
     </section>
 
-    <section class="feature">
+    <section class="feature flip">
       <div class="wrap">
         <div class="copy reveal">
           <p class="kicker">Physique</p>
@@ -373,7 +399,7 @@
       </div>
     </section>
 
-    <section class="feature flip">
+    <section class="feature">
       <div class="wrap">
         <div class="copy reveal">
           <p class="kicker">Accountability partner</p>
@@ -410,7 +436,7 @@
       <div class="reveal">
         <p class="kicker">Your data, your phone</p>
         <h2 id="privacy-title">Your log lives on your phone.</h2>
-        <p class="lede">Your workouts never leave your iPhone unless you send them yourself.</p>
+        <p class="lede">Your workouts never leave your iPhone unless you send them yourself, or turn on saving to Apple Health.</p>
       </div>
       <div class="facts reveal">
         <div><b>No sign-up</b><p>Open the app and start lifting. There is no account to make.</p></div>
@@ -439,6 +465,10 @@
       <details>
         <summary>What happens to my data if I get a new phone?</summary>
         <p>Go to Settings › Export file to save a backup, then use Import file on the new phone.</p>
+      </details>
+      <details>
+        <summary>Does it work with Apple Watch and Apple Health?</summary>
+        <p>Yes. The Watch app (watchOS 10 or later) installs with BeefCake on a paired Apple Watch. Start a workout on your iPhone, then log sets and run rests from your wrist; your iPhone keeps the workout. Apple Health is optional: turn on what you want in Settings, such as saving workouts, heart rate, weigh-ins and steps.</p>
       </details>
       <details>
         <summary>Does it work in kilograms?</summary>
