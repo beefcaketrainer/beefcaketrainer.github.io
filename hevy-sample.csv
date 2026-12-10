@@ -1,0 +1,13 @@
+"title","start_time","end_time","description","exercise_title","superset_id","exercise_notes","set_index","set_type","weight_lbs","reps","distance_km","duration_seconds","rpe"
+"Push","2 Dec 2026, 17:30","2 Dec 2026, 18:25","","Bench Press (Barbell)",,"",0,"warmup",95,10,,,
+"Push","2 Dec 2026, 17:30","2 Dec 2026, 18:25","","Bench Press (Barbell)",,"",1,"normal",155,8,,,
+"Push","2 Dec 2026, 17:30","2 Dec 2026, 18:25","","Bench Press (Barbell)",,"",2,"normal",165,6,,,
+"Push","2 Dec 2026, 17:30","2 Dec 2026, 18:25","","Overhead Press (Barbell)",,"",0,"normal",95,8,,,
+"Push","2 Dec 2026, 17:30","2 Dec 2026, 18:25","","Overhead Press (Barbell)",,"",1,"normal",95,7,,,
+"Pull","4 Dec 2026, 17:45","4 Dec 2026, 18:40","","Deadlift (Barbell)",,"",0,"normal",225,5,,,
+"Pull","4 Dec 2026, 17:45","4 Dec 2026, 18:40","","Deadlift (Barbell)",,"",1,"normal",245,5,,,
+"Pull","4 Dec 2026, 17:45","4 Dec 2026, 18:40","","Bent Over Row (Barbell)",,"",0,"normal",135,10,,,
+"Pull","4 Dec 2026, 17:45","4 Dec 2026, 18:40","","Bent Over Row (Barbell)",,"",1,"normal",135,9,,,
+"Legs","6 Dec 2026, 10:00","6 Dec 2026, 11:00","","Squat (Barbell)",,"",0,"normal",185,8,,,
+"Legs","6 Dec 2026, 10:00","6 Dec 2026, 11:00","","Squat (Barbell)",,"",1,"normal",205,6,,,
+"Legs","6 Dec 2026, 10:00","6 Dec 2026, 11:00","","Plank",,"",0,"normal",,,,60,
